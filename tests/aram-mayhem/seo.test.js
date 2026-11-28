@@ -22,7 +22,7 @@ import {
 const yi = guide.champions.find((champion) => champion.id === 'master-yi');
 
 test('별명 원본은 리그 오브 레전드 챔피언 전체와 가이드 챔피언을 모두 담는다', () => {
-	// Data Dragon 16.22.1 한국어 챔피언 수. 생성 script가 이름까지 대조한다.
+	// Data Dragon 16.23.1 한국어 챔피언 수. 생성 script가 이름까지 대조한다.
 	assert.equal(Object.keys(aliases.champions).length, 173);
 	for (const champion of guide.champions) {
 		assert.ok(champion.nameKo in aliases.champions, champion.nameKo);
@@ -67,7 +67,7 @@ test('챔피언 제목은 증바람·별명만 쓰고 증강·템트리·패치�
 	// 검색 결과는 설명 앞부분만 보여 주므로 챔피언 이름과 템트리로 시작한다.
 	assert.equal(
 		seo.description,
-		`증바람 마스터 이(마이) ${seo.summary} 칼바람 아수라장 26.22 패치 기준이며 통계 티어가 아닌 도파민 빌드입니다.`
+		`증바람 마스터 이(마이) ${seo.summary} 칼바람 아수라장 26.23 패치 기준이며 통계 티어가 아닌 도파민 빌드입니다.`
 	);
 });
 

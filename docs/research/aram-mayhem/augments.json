@@ -1,8 +1,8 @@
 {
-	"patch": "26.21",
-	"checkedAt": "2026-10-24",
+	"patch": "26.23",
+	"checkedAt": "2026-11-28",
 	"coverageComplete": true,
-	"coverageNoteKo": "26.21(클라이언트 16.21) CommunityDragon의 한국어 클라이언트 데이터로 아수라장(KIWI) 목록을 대조했습니다. 일반 선택 증강 235개를 모두 포함합니다. 26.21 삭제 증강 13개는 클라이언트 목록에 없고, 클라이언트에서 비활성(Enabled:false)인 9개는 제외했습니다. 펜타킬 헤드라이너 전용 증강 4개(헤비·파워·스래시·둠)는 일반 선택지가 아니어서 넣지 않았습니다.",
+	"coverageNoteKo": "26.21(클라이언트 16.21) CommunityDragon의 한국어 클라이언트 데이터로 아수라장(KIWI) 목록을 대조했습니다. 일반 선택 증강 235개를 모두 포함합니다. 26.21 삭제 증강 13개는 클라이언트 목록에 없고, 클라이언트에서 비활성(Enabled:false)인 9개는 제외했습니다. 펜타킬 헤드라이너 전용 증강 4개(헤비·파워·스래시·둠)는 일반 선택지가 아니어서 넣지 않았습니다. 2026-11-28 26.23(클라이언트 16.23) 아수라장 목록과 다시 대조했습니다. 목록에서 빠진 5개(26.22: 2연속 공격·서포터 주력, 26.23: 상어 폭풍·방출 역장·격려하기)를 지우고, 새로 생긴 6개(26.22: RISE·원 히트 원더, 26.23: 요새화·신비한 방호·점액 천지·더욱 굳건한 태세)를 더했습니다. 일반 선택 증강은 236개입니다.",
 	"augments": [
 		{
 			"id": "bees",
@@ -75,14 +75,16 @@
 				"https://aramgg.com/ko/augments",
 				"https://www.leagueoflegends.com/ko-kr/news/game-updates/league-of-legends-patch-26-21-notes/",
 				"https://mobalytics.gg/lol/tier-list/mayhem",
-				"https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/ko_kr/v1/cherry-augments.json"
+				"https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/ko_kr/v1/cherry-augments.json",
+				"https://www.leagueoflegends.com/ko-kr/news/game-updates/league-of-legends-patch-26-23-notes/"
 			],
 			"confidence": "high",
 			"availability": "listed",
 			"sourcePatch": "26.21",
 			"clientId": 3078,
 			"clientNameId": "TheBoomAndTheBass",
-			"clientVerified": true
+			"clientVerified": true,
+			"noteKo": "26.23 너프: 피해량 50~200 + 공격력 50% + 주문력 30% → 50~175 + 공격력 40% + 주문력 25%."
 		},
 		{
 			"id": "infinite-recursion",
@@ -3663,26 +3665,6 @@
 			"clientVerified": true
 		},
 		{
-			"id": "shark-tempest",
-			"nameKo": "상어 폭풍",
-			"nameEn": "Shark Tempest",
-			"tier": "gold",
-			"effectKo": "눈덩이 주위와 적중 지점에서 상어가 피해와 둔화를 줍니다.",
-			"tags": ["utility"],
-			"sources": [
-				"https://aramgg.com/ko/augments",
-				"https://mobalytics.gg/lol/tier-list/mayhem",
-				"https://arammayhem.com/data/v1/latest/augments.json",
-				"https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/ko_kr/v1/cherry-augments.json"
-			],
-			"confidence": "medium",
-			"availability": "listed",
-			"sourcePatch": "26.21",
-			"clientId": 2034,
-			"clientNameId": "SharkTempest",
-			"clientVerified": true
-		},
-		{
 			"id": "apex-inventor",
 			"nameKo": "최첨단 발명가",
 			"nameEn": "Apex Inventor",
@@ -4062,27 +4044,6 @@
 			"clientVerified": true
 		},
 		{
-			"id": "pat-on-the-back",
-			"nameKo": "격려하기",
-			"nameEn": "Pat On The Back",
-			"tier": "gold",
-			"effectKo": "아군을 스쳐 지나가면 보호막과 이동 속도를 얻습니다.",
-			"tags": ["shield", "utility"],
-			"sources": [
-				"https://aramgg.com/ko/augments",
-				"https://mobalytics.gg/lol/tier-list/mayhem",
-				"https://arammayhem.com/data/v1/latest/augments.json",
-				"https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/ko_kr/v1/cherry-augments.json"
-			],
-			"confidence": "medium",
-			"availability": "listed",
-			"sourcePatch": "26.21",
-			"noteKo": "출처 사이트끼리 삭제 여부가 달랐습니다. 26.21 클라이언트 아수라장 목록에서 활성 상태를 확인했습니다.",
-			"clientId": 2137,
-			"clientNameId": "PatOnTheBack",
-			"clientVerified": true
-		},
-		{
 			"id": "titans-resolve",
 			"nameKo": "거인의 결의",
 			"nameEn": "Titan's Resolve",
@@ -4304,26 +4265,6 @@
 			"clientVerified": true
 		},
 		{
-			"id": "surge-field",
-			"nameKo": "방출 역장",
-			"nameEn": "Surge Field",
-			"tier": "prismatic",
-			"effectKo": "궁극기 사용 시 가속·이동 속도와 추가 공격을 제공하는 영역이 생깁니다.",
-			"tags": ["ability-haste", "utility"],
-			"sources": [
-				"https://aramgg.com/ko/augments",
-				"https://mobalytics.gg/lol/tier-list/mayhem",
-				"https://arammayhem.com/data/v1/latest/augments.json",
-				"https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/ko_kr/v1/cherry-augments.json"
-			],
-			"confidence": "medium",
-			"availability": "listed",
-			"sourcePatch": "26.21",
-			"clientId": 2134,
-			"clientNameId": "SurgeField",
-			"clientVerified": true
-		},
-		{
 			"id": "shrink-ray",
 			"nameKo": "감쇠 광선",
 			"nameEn": "Shrink Ray",
@@ -4534,14 +4475,16 @@
 			"sources": [
 				"https://www.leagueoflegends.com/ko-kr/news/game-updates/league-of-legends-patch-26-21-notes/",
 				"https://mobalytics.gg/lol/tier-list/mayhem",
-				"https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/ko_kr/v1/cherry-augments.json"
+				"https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/ko_kr/v1/cherry-augments.json",
+				"https://www.leagueoflegends.com/ko-kr/news/game-updates/league-of-legends-patch-26-23-notes/"
 			],
 			"confidence": "high",
 			"availability": "listed",
 			"sourcePatch": "26.21",
 			"clientId": 3048,
 			"clientNameId": "BouncingBees",
-			"clientVerified": true
+			"clientVerified": true,
+			"noteKo": "26.23 조정: 기본 공격 피해량 비율 50~100% → 60%."
 		},
 		{
 			"id": "no-mana-no-problem",
@@ -4591,14 +4534,16 @@
 			"sources": [
 				"https://www.leagueoflegends.com/ko-kr/news/game-updates/league-of-legends-patch-26-21-notes/",
 				"https://mobalytics.gg/lol/tier-list/mayhem",
-				"https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/ko_kr/v1/cherry-augments.json"
+				"https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/ko_kr/v1/cherry-augments.json",
+				"https://www.leagueoflegends.com/ko-kr/news/game-updates/league-of-legends-patch-26-23-notes/"
 			],
 			"confidence": "high",
 			"availability": "listed",
 			"sourcePatch": "26.21",
 			"clientId": 3039,
 			"clientNameId": "Salvation",
-			"clientVerified": true
+			"clientVerified": true,
+			"noteKo": "26.23 버프: 재사용 대기시간 90초 → 70초."
 		},
 		{
 			"id": "icathias-fall",
@@ -4658,42 +4603,122 @@
 			"clientVerified": true
 		},
 		{
-			"id": "double-strike",
-			"nameKo": "2연속 공격",
-			"nameEn": "Double Strike",
+			"id": "fortified",
+			"nameKo": "요새화",
+			"nameEn": "Fortified",
 			"tier": "silver",
-			"effectKo": "지정된 스킬의 적중 시 효과가 한 번 더 적용됩니다.",
-			"tags": ["on-hit"],
+			"effectKo": "방어력을 얻고 추가 방어력이 늘어납니다.",
+			"tags": ["tank"],
 			"sources": [
-				"https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/ko_kr/v1/cherry-augments.json",
-				"https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/ko_kr/v1/augment-lists.json"
+				"https://www.leagueoflegends.com/ko-kr/news/game-updates/league-of-legends-patch-26-23-notes/",
+				"https://raw.communitydragon.org/16.23/plugins/rcp-be-lol-game-data/global/ko_kr/v1/cherry-augments.json",
+				"https://raw.communitydragon.org/16.23/plugins/rcp-be-lol-game-data/global/ko_kr/v1/augment-lists.json"
 			],
 			"confidence": "medium",
 			"availability": "listed",
-			"sourcePatch": "26.21",
-			"noteKo": "1·2차 조사 목록에 없던 증강입니다. 26.21 클라이언트 데이터에서 추가했습니다. 챔피언 조합 근거는 아직 없습니다.",
-			"clientId": 2148,
-			"clientNameId": "DoubleStrike",
-			"clientVerified": true
+			"sourcePatch": "26.23",
+			"clientId": 3265,
+			"clientNameId": "Fortified",
+			"clientVerified": true,
+			"noteKo": "26.23 신규 증강입니다. 방어력 20을 얻고 추가 방어력이 25% 늘어납니다. 챔피언 조합 근거는 아직 없습니다."
 		},
 		{
-			"id": "support-main",
-			"nameKo": "서포터 주력",
-			"nameEn": "Support Main",
+			"id": "mystic-guard",
+			"nameKo": "신비한 방호",
+			"nameEn": "Mystic Guard",
 			"tier": "silver",
-			"effectKo": "아군 회복량 퀘스트를 채우면 내 모든 회복 효과에 추가 지속 회복이 붙습니다.",
-			"tags": ["heal", "quest"],
+			"effectKo": "마법 저항력을 얻고 추가 마법 저항력이 늘어납니다.",
+			"tags": ["tank"],
 			"sources": [
-				"https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/ko_kr/v1/cherry-augments.json",
-				"https://raw.communitydragon.org/latest/plugins/rcp-be-lol-game-data/global/ko_kr/v1/augment-lists.json"
+				"https://www.leagueoflegends.com/ko-kr/news/game-updates/league-of-legends-patch-26-23-notes/",
+				"https://raw.communitydragon.org/16.23/plugins/rcp-be-lol-game-data/global/ko_kr/v1/cherry-augments.json",
+				"https://raw.communitydragon.org/16.23/plugins/rcp-be-lol-game-data/global/ko_kr/v1/augment-lists.json"
 			],
 			"confidence": "medium",
 			"availability": "listed",
-			"sourcePatch": "26.21",
-			"noteKo": "1·2차 조사 목록에 없던 증강입니다. 26.21 클라이언트 데이터에서 추가했습니다. 챔피언 조합 근거는 아직 없습니다.",
-			"clientId": 2108,
-			"clientNameId": "SupportMain",
-			"clientVerified": true
+			"sourcePatch": "26.23",
+			"clientId": 3264,
+			"clientNameId": "MysticGuard",
+			"clientVerified": true,
+			"noteKo": "26.23 신규 증강입니다. 마법 저항력 20을 얻고 추가 마법 저항력이 25% 늘어납니다. 챔피언 조합 근거는 아직 없습니다."
+		},
+		{
+			"id": "slime-time",
+			"nameKo": "점액 천지",
+			"nameEn": "Slime Time",
+			"tier": "silver",
+			"effectKo": "몇 초마다 점액이 자동으로 터져 주변 적에게 마법 피해를 줍니다. 챔피언에게 맞으면 밟을 때 체력을 회복하는 방울이 생깁니다.",
+			"tags": ["tank", "heal"],
+			"sources": [
+				"https://www.leagueoflegends.com/ko-kr/news/game-updates/league-of-legends-patch-26-23-notes/",
+				"https://raw.communitydragon.org/16.23/plugins/rcp-be-lol-game-data/global/ko_kr/v1/cherry-augments.json",
+				"https://raw.communitydragon.org/16.23/plugins/rcp-be-lol-game-data/global/ko_kr/v1/augment-lists.json"
+			],
+			"confidence": "medium",
+			"availability": "listed",
+			"sourcePatch": "26.23",
+			"clientId": 3262,
+			"clientNameId": "ARAM_SlimeTime",
+			"clientVerified": true,
+			"noteKo": "26.23 신규 증강입니다. 피해량은 최대 체력에 비례합니다. 적은 방울을 밟아 없앨 수 있습니다. 챔피언 조합 근거는 아직 없습니다."
+		},
+		{
+			"id": "steadfaster-presence",
+			"nameKo": "더욱 굳건한 태세",
+			"nameEn": "Steadfaster Presence",
+			"tier": "gold",
+			"effectKo": "추가 방어력·마법 저항력·강인함을 얻습니다. 체력이 40% 아래면 효과가 커집니다.",
+			"tags": ["tank"],
+			"sources": [
+				"https://www.leagueoflegends.com/ko-kr/news/game-updates/league-of-legends-patch-26-23-notes/",
+				"https://raw.communitydragon.org/16.23/plugins/rcp-be-lol-game-data/global/ko_kr/v1/cherry-augments.json",
+				"https://raw.communitydragon.org/16.23/plugins/rcp-be-lol-game-data/global/ko_kr/v1/augment-lists.json"
+			],
+			"confidence": "medium",
+			"availability": "listed",
+			"sourcePatch": "26.23",
+			"clientId": 3263,
+			"clientNameId": "SteadfastPresence",
+			"clientVerified": true,
+			"noteKo": "26.23 신규 증강입니다. 챔피언 조합 근거는 아직 없습니다."
+		},
+		{
+			"id": "rise",
+			"nameKo": "RISE",
+			"nameEn": "RISE",
+			"tier": "prismatic",
+			"effectKo": "지정된 스킬로 적 챔피언을 처치하면 그 스킬을 다시 쓸 수 있습니다. 다시 쓸 때마다 피해가 커집니다.",
+			"tags": ["utility"],
+			"sources": [
+				"https://raw.communitydragon.org/16.23/plugins/rcp-be-lol-game-data/global/ko_kr/v1/cherry-augments.json",
+				"https://raw.communitydragon.org/16.23/plugins/rcp-be-lol-game-data/global/ko_kr/v1/augment-lists.json"
+			],
+			"confidence": "medium",
+			"availability": "listed",
+			"sourcePatch": "26.22",
+			"clientId": 3159,
+			"clientNameId": "RISE",
+			"clientVerified": true,
+			"noteKo": "26.22에 추가됐지만 26.22 업데이트 때 빠뜨린 증강입니다. 2026-11-28 26.23 클라이언트 데이터에서 추가했습니다. 최대 2회 더 다시 쓸 수 있습니다. 챔피언 조합 근거는 아직 없습니다."
+		},
+		{
+			"id": "one-hit-wonder",
+			"nameKo": "원 히트 원더",
+			"nameEn": "One Hit Wonder",
+			"tier": "gold",
+			"effectKo": "지정된 스킬이 스킬 가속 대신 피해량 증가를 얻습니다.",
+			"tags": ["ability-haste"],
+			"sources": [
+				"https://raw.communitydragon.org/16.23/plugins/rcp-be-lol-game-data/global/ko_kr/v1/cherry-augments.json",
+				"https://raw.communitydragon.org/16.23/plugins/rcp-be-lol-game-data/global/ko_kr/v1/augment-lists.json"
+			],
+			"confidence": "medium",
+			"availability": "listed",
+			"sourcePatch": "26.22",
+			"clientId": 3060,
+			"clientNameId": "OneHitWonder",
+			"clientVerified": true,
+			"noteKo": "26.22에 추가됐지만 26.22 업데이트 때 빠뜨린 증강입니다. 2026-11-28 26.23 클라이언트 데이터에서 추가했습니다. 그 스킬은 더 이상 스킬 가속 효과를 받지 않습니다. 챔피언 조합 근거는 아직 없습니다."
 		}
 	]
 }
