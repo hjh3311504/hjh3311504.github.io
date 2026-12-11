@@ -56,6 +56,12 @@ for (const width of [1440, 390]) {
 			await expect(page.getByRole('button', { name: '경기 배속 전환' })).toHaveText('1배속');
 			await expect(page.getByRole('slider', { name: '소리 크기', exact: true })).toHaveValue('30');
 		};
+		// 결과 창의 X 버튼은 결과를 지우고 참가자 설정은 남긴 채 출발 화면으로 되돌린다.
+		await finish();
+		await page.getByRole('button', { name: '결과 닫고 초기화', exact: true }).click();
+		await ready();
+		await expect(page.getByLabel('참가자 이름')).toHaveValue('첫째\n둘째\n셋째');
+		await expect(start).toBeFocused();
 		await finish();
 		await page.getByLabel('참가자 이름').fill('수정된 첫째\n둘째\n셋째');
 		await ready();

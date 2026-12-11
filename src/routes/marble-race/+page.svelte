@@ -806,6 +806,7 @@
 					{toggleSound}
 					{toggleFullscreen}
 					{copyResult}
+					closeResult={reset}
 					{inspectMap}
 					{stopInspecting}
 				/>

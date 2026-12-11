@@ -1,10 +1,32 @@
 <script>
+	import IconButton from './IconButton.svelte';
 	import Surface from './Surface.svelte';
 
-	let { title, titleId = undefined, class: className = '', children, actions } = $props();
+	let {
+		title,
+		titleId = undefined,
+		class: className = '',
+		children,
+		actions,
+		closeLabel = '닫기',
+		onclose = undefined
+	} = $props();
 </script>
 
-<Surface class={['ui-overlay-card', className].filter(Boolean).join(' ')}>
+<Surface class={['ui-overlay-card', onclose && 'has-close', className].filter(Boolean).join(' ')}>
+	{#if onclose}<IconButton class="ui-overlay-card-close" label={closeLabel} onclick={onclose}
+			><svg
+				width="15"
+				height="15"
+				viewBox="0 0 24 24"
+				fill="none"
+				stroke="currentColor"
+				stroke-width="2"
+				stroke-linecap="round"
+				stroke-linejoin="round"
+				aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg
+			></IconButton
+		>{/if}
 	<strong id={titleId} class="ui-overlay-card-title" class:has-body={Boolean(children)}
 		>{title}</strong
 	>
@@ -29,6 +51,15 @@
 		line-height: 1.55;
 		word-break: keep-all;
 		overflow-wrap: anywhere;
+	}
+	:global(.ui-overlay-card.has-close) {
+		position: relative;
+		padding-inline: var(--space-48);
+	}
+	:global(.ui-overlay-card-close) {
+		position: absolute;
+		top: var(--space-8);
+		right: var(--space-8);
 	}
 	.ui-overlay-card-title {
 		display: block;
