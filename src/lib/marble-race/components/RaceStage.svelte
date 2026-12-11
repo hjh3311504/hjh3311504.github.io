@@ -1,4 +1,5 @@
 <script>
+	import { tick } from 'svelte';
 	import WinnerCelebration from '$lib/marble-race/components/WinnerCelebration.svelte';
 	import Button from '$lib/components/ui/Button.svelte';
 	import Toast from '$lib/components/ui/Toast.svelte';
@@ -51,6 +52,7 @@
 		toggleSound,
 		toggleFullscreen,
 		copyResult,
+		closeResult,
 		inspectMap,
 		stopInspecting
 	} = $props();
@@ -65,6 +67,12 @@
 		observer.observe(canvas);
 		return () => observer.disconnect();
 	});
+	// 결과 창을 닫으면 경기를 처음 상태로 되돌리고 새 출발 창의 시작 버튼으로 초점을 옮긴다.
+	async function closeAndFocus() {
+		closeResult();
+		await tick();
+		stage?.querySelector('.stage-overlay .ui-overlay-card-actions button')?.focus();
+	}
 	function toggleMinimap() {
 		minimapEnabled = !minimapEnabled;
 		minimapToggle?.focus();
@@ -153,7 +161,10 @@
 			oninspect={inspectMap}
 			onleave={stopInspecting}
 		/><WinnerPanel winners={selectedWinners} {celebrating} {reduced} />
-		{#if status === 'ready' && showResult}<StageOverlay title="축하합니다!"
+		{#if status === 'ready' && showResult}<StageOverlay
+				title="축하합니다!"
+				closeLabel="결과 닫고 초기화"
+				onclose={closeAndFocus}
 				><p>{raceModeLabel} 당첨</p>
 				{#if selectedWinners.length <= 6}<div class="winner-names">
 						{#each selectedWinners as winner (winner.id)}<span
