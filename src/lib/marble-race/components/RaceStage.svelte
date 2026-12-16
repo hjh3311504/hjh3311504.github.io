@@ -112,7 +112,7 @@
 				aria-label="스킬 사용"
 				aria-pressed={skillsEnabled}
 				title={status === 'ready'
-					? '낮은 확률로 원형 파동을 발사해 주변 구슬을 밀어냅니다.'
+					? '낮은 확률로 원형 파동·번개·바람 중 하나를 사용합니다.'
 					: '경기를 종료하고 출발 준비 화면에서 변경해 주세요.'}
 				disabled={!ready || status !== 'ready'}
 				onclick={toggleSkills}
