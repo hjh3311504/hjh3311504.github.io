@@ -2,7 +2,7 @@ import { siteBaseUrl, image, imageAlt } from '../data/meta.js';
 
 export const blogTitle = '블로그';
 export const blogDescription =
-	'파일·이미지·데이터를 다루다 막히는 문제를 직접 실험해 정리하고, 도구 사용법을 소개합니다.';
+	'직접 만든 도구의 사용법과, 쓰다가 막히는 문제를 실제로 재현해 고치는 방법을 정리합니다.';
 export const author = { name: 'Seta', url: `${siteBaseUrl}/about` };
 export const programs = {
 	'team-maker': { name: '팀 메이커', href: '/team-maker' },

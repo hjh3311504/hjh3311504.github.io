@@ -4,7 +4,7 @@ title: '웹페이지를 PDF로 보관할 때: 마지막 쪽과 원문 링크까�
 summary: '운영 중인 블로그 글을 PDF로 저장하니 마지막인5쪽에 안내가 조금 남았습니다. 빈 쪽으로 오해하기 쉬운 부분과 표·그림·링크를 확인하는 방법을 정리합니다.'
 category: file
 publishedAt: '2026-10-30'
-published: true
+published: false
 ---
 
 ## 마지막 쪽이 거의 비어 있어도 먼저 읽어보세요

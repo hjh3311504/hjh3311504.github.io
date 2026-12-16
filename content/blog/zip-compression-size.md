@@ -4,7 +4,7 @@ title: 'ZIP으로 압축해도 용량이 줄지 않는 이유: 파일4개 비교
 summary: '반복 문장, PNG, JPG, 작은 텍스트를 각각 ZIP으로 묶었습니다. 압축이 잘되는 경우와 오히려 용량이 늘어나는 경우를 실측값으로 설명합니다.'
 category: file
 publishedAt: '2026-10-10'
-published: true
+published: false
 ---
 
 ## ZIP은 용량을 줄이는 일과 파일을 묶는 일을 함께 합니다

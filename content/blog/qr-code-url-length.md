@@ -5,7 +5,7 @@ summary: '주소 길이를 36·125·285바이트로 바꾸고 QR의 칸 수를 �
 program: qr-code
 category: tool
 publishedAt: '2026-10-20'
-published: true
+published: false
 ---
 
 ## QR 그림의 바깥 크기가 같아도 안쪽은 다릅니다
