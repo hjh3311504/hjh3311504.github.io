@@ -363,7 +363,7 @@
 		if (!ready || status !== 'ready') return;
 		skillsEnabled = !skillsEnabled;
 		liveAnnouncement = skillsEnabled
-			? '스킬 사용 ON. 낮은 확률로 파동을 발사해 주변 구슬을 밀어냅니다.'
+			? '스킬 사용 ON. 낮은 확률로 원형 파동·번개·바람 중 하나를 사용합니다.'
 			: '스킬 사용 OFF';
 	}
 	function shufflePositions() {
