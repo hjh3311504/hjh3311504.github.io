@@ -5,7 +5,7 @@ summary: '같은 주소로 만든 QR 이미지4개를 비교했습니다. 여백
 program: qr-code
 category: tool
 publishedAt: '2026-10-11'
-published: true
+published: false
 ---
 
 ## 먼저 원본 이미지와 연결 주소를 나눠 확인하세요

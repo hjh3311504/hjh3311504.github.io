@@ -5,7 +5,7 @@ summary: '이름 입력부터 명단 저장까지, 화면을 보며5단계로 �
 program: team-maker
 category: introduction
 publishedAt: '2026-09-29'
-updatedAt: '2026-11-10'
+updatedAt: '2026-12-16'
 published: true
 ---
 
@@ -94,7 +94,6 @@ published: true
 ## 함께 읽으면 좋은 글
 
 - 저장한 명단이 보이지 않는다면 [브라우저에 저장한 내용이 사라졌다면](/blog/browser-local-storage)에서 확인 순서를 보세요.
-- 이름 목록을 CSV 파일로 관리한다면 [CSV에서 열이 밀리는 이유](/blog/csv-columns-and-quotes)에서 쉼표와 따옴표 규칙을 확인하세요.
 - 참가자 중 당첨자를 뽑으려면 [ASMR 구슬 레이스 소개](/blog/marble-race-introduction)를 이어서 보세요.
 
 실제 도구는 [팀 메이커](/team-maker)에서 바로 열 수 있습니다.

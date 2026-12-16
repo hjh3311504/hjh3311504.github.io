@@ -65,7 +65,7 @@
 			kind: '가이드',
 			icon: 'blog',
 			iconClass: 'blog-project-icon',
-			description: '파일·이미지·데이터 문제를 직접 실험하고 확인 순서로 정리한 글입니다.'
+			description: '도구를 쓰다 막히는 문제를 직접 재현하고 고치는 방법을 정리한 글입니다.'
 		}
 	];
 

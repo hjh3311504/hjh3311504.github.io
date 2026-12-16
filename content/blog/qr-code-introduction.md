@@ -5,7 +5,7 @@ summary: '주소를 QR 코드로 바꾸고 저장·인쇄하는 과정을 화면
 program: qr-code
 category: introduction
 publishedAt: '2026-09-29'
-updatedAt: '2026-11-10'
+updatedAt: '2026-12-16'
 published: true
 ---
 
@@ -89,8 +89,6 @@ SVG는 제목을 도형으로 바꿔 저장합니다. 이모지처럼 지원하�
 
 ## 함께 읽으면 좋은 글
 
-- QR이 잘 읽히지 않는다면 [QR 코드가 안 읽힐 때](/blog/qr-code-readability)에서 여백과 이미지 크기를 비교한 결과를 보세요.
-- 안내문에 QR과 글자를 함께 넣는다면 [JPG와 PNG, 글자가 들어간 이미지는 무엇으로 저장할까?](/blog/jpg-vs-png-for-text)를 참고하세요.
 - 북마크가 사라졌다면 [브라우저에 저장한 내용이 사라졌다면](/blog/browser-local-storage)에서 확인 순서를 보세요.
 
 실제 도구는 [QR 코드 만들기](/qr-code)에서 바로 열 수 있습니다.
