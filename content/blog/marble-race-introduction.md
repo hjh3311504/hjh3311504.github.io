@@ -5,7 +5,7 @@ summary: '참가자 입력부터 결과 확인까지, 소리와 함께 즐기는
 program: marble-race
 category: introduction
 publishedAt: '2026-09-29'
-updatedAt: '2026-10-15'
+updatedAt: '2026-12-22'
 published: true
 ---
 
@@ -93,6 +93,7 @@ published: true
 
 ## 함께 읽으면 좋은 글
 
+- 당첨자가 어떻게 정해지는지 궁금하다면 [ASMR 구슬 레이스 추첨은 공정할까?](/blog/marble-race-fairness)를 보세요.
 - 추첨 전에 팀부터 나눠야 한다면 [팀 메이커 사용 안내](/blog/team-maker-introduction)를 보세요.
 - 당첨자에게 신청서 주소를 나눠준다면 [QR 코드 만들기 안내](/blog/qr-code-introduction)를 이어서 보세요.
 - 저장한 명단이나 맵이 보이지 않는다면 [브라우저에 저장한 내용이 사라졌다면](/blog/browser-local-storage)에서 확인 순서를 보세요.
