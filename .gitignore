@@ -11,6 +11,8 @@ vite.config.ts.timestamp-*
 .jampack
 /output/playwright/
 /output/pdf/
+/output/adsense-research/
+/output/review/
 /.playwright-cli/
 __pycache__/
 
